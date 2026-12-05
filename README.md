@@ -2,8 +2,7 @@
 
 OpsPilot is an operations cockpit for coaching institutes that turns incoming WhatsApp inquiries into qualified leads, booked demo classes, owner-approved invoices, and tracked admissions — with deterministic course-fee grounding and human-in-the-loop approval for every money message.
 
-- **Live Base44 URL:** `<LIVE_BASE44_URL_PLACEHOLDER>`
-- **Demo Video:** `<DEMO_VIDEO_URL_PLACEHOLDER>`
+- **Live Base44 URL:** https://theopspilot.base44.app
 
 > **Transparency Note:** Built originally on **Base44** (TanStack Start + React + Tailwind + shadcn/Radix). This repository exports the standalone offline-capable browser codebase (`src/`), with Base44 platform-only wiring (`base44/`, `src/api/base44Client.js`, `src/lib/app-params.js`, `src/lib/auth-middleware.js`, `src/lib/error-capture*.js`, `wrangler.jsonc`) removed and all state backed by browser `localStorage` (`opspilot.local.v1`). Note that `package.json` retains the original template dependency list; if your clone does not use Base44's live server, see `SETUP.md` for running locally with `npm install` + `npm run dev`.
 
